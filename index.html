@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./dist/output.css" rel="stylesheet">
+    <title>Login</title>
+</head>
+<body>
+    
+    <div class="grid grid-cols-4 h-screen">
+        <div class="grid items-center bg-blue-500 p-6 col-span-1">
+            <div class="flex flex-col justify-center items-center bg-yellow-200 shadow-lg rounded-md p-5 gap-6 h-auto">
+                <div class="bg-white rounded-full shadow-lg mb-5 mt-5">
+                    <img src="/src/img/Logo.png" alt="Escudo Colegio"
+                        class="object-cover w-48 h-48">
+                </div>
+                <form action="#" class="flex flex-col w-full gap-2 p-5 bg-gray-50 shadow-sm">
+                    <label for="email" class="font-bold text-sm ">Ingrese su Email:</label>
+                    <input type="email" id="email" placeholder="U2X3XXXXX@siestitas.edu.pe"
+                    class="rounded-md p-2">
+                    <label for="password" class="font-bold text-sm ">Ingrese la contraseña:</label>
+                    <input type="password" id="password" placeholder="**********"
+                    class="rounded-md p-2">
+
+                    <button type="submit" class="bg-slate-200 rounded-lg w-auto h-10 hover:bg-gray-300 transition delay-100">Verificar</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="col-start-2 col-end-5 flex justify-center items-center overflow-hidden">
+            <img src="/src/img/colegio.png" 
+                alt="Imagen de colegio"
+                class="object-cover w-full h-full">
+        </div>
+
+    </div>
+
+</body>
+</html>
